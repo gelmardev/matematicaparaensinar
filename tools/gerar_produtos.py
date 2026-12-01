@@ -73,7 +73,7 @@ def main():
     for parte in partes:
         linhas = parte.split('\n')
         nome = linhas[0].strip()
-        pasta = link = ''
+        pasta = link = video = capa_tut = ''
         blocos, para, lista = [], [], []
         em_desc = False
         def flush():
@@ -88,6 +88,10 @@ def main():
                 if m: pasta = m.group(1).strip()
                 m = re.match(r'- Link de compra:\s*(.+)', s)
                 if m: link = m.group(1).strip()
+                m = re.match(r'- Vídeo tutorial:\s*(.+)', s)
+                if m: video = m.group(1).strip()
+                m = re.match(r'- Capa do tutorial:\s*(.+)', s)
+                if m: capa_tut = m.group(1).strip()
                 if s.startswith('**Descrição:**'): em_desc = True
                 continue
             if not s: flush(); continue
@@ -107,9 +111,13 @@ def main():
         if not imgs: avisos.append(f'SEM IMAGEM: {nome} ({pasta})')
         pendente = (not link) or link.upper().startswith('PENDENTE') or not link.startswith('http')
         if pendente: avisos.append(f'LINK PENDENTE: {nome}')
-        produtos.append({'slug': slug, 'nome': nome, 'capa': imgs[0] if imgs else '',
-                         'imagens': imgs, 'link': '' if pendente else link,
-                         'resumo': resumo(blocos), 'descricao': blocos})
+        prod = {'slug': slug, 'nome': nome, 'capa': imgs[0] if imgs else '',
+                'imagens': imgs, 'link': '' if pendente else link,
+                'resumo': resumo(blocos), 'descricao': blocos}
+        if video and capa_tut:
+            if not os.path.isfile(capa_tut): avisos.append(f'SEM IMAGEM DO TUTORIAL: {nome} ({capa_tut})')
+            prod['videoTutorial'] = video; prod['capaTutorial'] = capa_tut
+        produtos.append(prod)
     with open('js/produtos-data.js', 'w', encoding='utf-8') as f:
         f.write('/* GERADO por tools/gerar_produtos.py a partir de produtos.md. Não edite à mão. */\n')
         f.write('window.PRODUTOS = ' + json.dumps(produtos, ensure_ascii=False, indent=1) + ';\n')

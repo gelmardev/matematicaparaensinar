@@ -75,4 +75,13 @@
   .p-main { padding-bottom: 76px; }
   .rodape { padding-bottom: 84px; }
 }
+/* Vídeo tutorial (opcional) */
+.p-tutorial { margin: 1.4em 0 0; }
+.p-tutorial__legenda { margin: 0 0 .5em; font-family: Arial, Helvetica, sans-serif; font-weight: 700; color: #042772; }
+.p-tutorial__link { display: block; width: 260px; max-width: 100%; border-radius: 14px; box-shadow: 0 6px 18px rgba(4, 39, 114, .18); transition: transform .2s ease; cursor: pointer; }
+.p-tutorial__link img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.p-tutorial__link:hover { transform: scale(1.03); }
+.p-tutorial__link:focus-visible { outline: 3px solid #02a25e; outline-offset: 3px; }
+@media (max-width: 640px) { .p-tutorial__link { width: 100%; max-width: 320px; } }
+
 @media (prefers-reduced-motion: reduce) { .p-cta-corpo .botao { animation: none; } }

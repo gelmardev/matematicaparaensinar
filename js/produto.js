@@ -42,6 +42,13 @@
       }).join('') + '</div>'
     : '';
 
+  // Bloco de vídeo tutorial (só aparece se o produto tiver videoTutorial e capaTutorial)
+  var tutorial = (p.videoTutorial && p.capaTutorial)
+    ? '<div class="p-tutorial"><p class="p-tutorial__legenda">Veja como usar este material</p>' +
+      '<a class="p-tutorial__link" href="' + escapar(p.videoTutorial) + '" target="_blank" rel="noopener">' +
+      '<img src="' + raiz + escapar(p.capaTutorial) + '" alt="Assistir ao vídeo tutorial: como usar os moldes de sólidos geométricos" loading="lazy"></a></div>'
+    : '';
+
   alvo.innerHTML =
     '<section class="p-hero"><div class="container p-grade">' +
       '<div class="galeria">' +
@@ -50,7 +57,7 @@
       '<div class="p-info">' +
         '<p class="etiqueta etiqueta--verde">Material Matemática para Ensinar</p>' +
         '<h1 class="p-titulo">' + escapar(p.nome) + '</h1>' + boneca('titulo') +
-        '<div class="p-intro">' + intro.map(function (b) { return '<p>' + b.texto + '</p>'; }).join('') + '</div>' +
+        '<div class="p-intro">' + intro.map(function (b) { return '<p>' + b.texto + '</p>'; }).join('') + '</div>' + tutorial +
         '<div class="p-cta-corpo">' + botao('') + '</div>' +
         (corpoConteudo ? '<div class="p-conteudo">' + boneca('conteudo') + corpoConteudo + '</div>' : '') +
       '</div>' +

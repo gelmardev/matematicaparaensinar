@@ -121,7 +121,9 @@ window.PRODUTOS = [
     "tipo": "p",
     "texto": "Guia Rápido dos Sólidos Geométricos, com informações essenciais para consulta e apoio às aulas."
    }
-  ]
+  ],
+  "videoTutorial": "https://www.instagram.com/reel/DgY6XYLhnf-/?lqvp=eGt3cXJzeTd2aHQw",
+  "capaTutorial": "imagens/capas-videos-internos/capa-tutorial-solidos-geometricos.png"
  },
  {
   "slug": "resumo-divisores",

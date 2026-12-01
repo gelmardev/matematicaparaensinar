@@ -54,6 +54,8 @@ Uma proposta que utiliza recursos simples e acessíveis para relacionar a matem�
 ## 3. Moldes de Sólidos Geométricos
 - Pasta de imagens: imagens/produtos/moldes-solidos-geometricos/
 - Link de compra: https://pay.hotmart.com/P107551401P
+- Vídeo tutorial: https://www.instagram.com/reel/DgY6XYLhnf-/?lqvp=eGt3cXJzeTd2aHQw
+- Capa do tutorial: imagens/capas-videos-internos/capa-tutorial-solidos-geometricos.png
 
 **Descrição:**
 Material digital em PDF com moldes de sólidos geométricos planificados, desenvolvidos para impressão, recorte e montagem, possibilitando o uso de barbante para explorar os sólidos de forma prática e visual.
