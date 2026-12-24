@@ -1,0 +1,317 @@
+{
+ "imagens/leves/boneca-natal/animada.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "946ad3297ef8d4762dd94f6b8f720d166d16012e-440"
+ },
+ "imagens/leves/boneca-natal/apontando-baixo-direita.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "d80807dde59887734650c872d9d711c40432378f-440"
+ },
+ "imagens/leves/boneca-natal/apontando-baixo-esquerda.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "93851b1988ee2c681c64771adf1193a6438d8f63-440"
+ },
+ "imagens/leves/boneca-natal/apontando-cima.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "b31cad7c1128cfcac1824cd4dc0a92b00b05ded3-440"
+ },
+ "imagens/leves/boneca-natal/apontando-direita.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "c9ae65f0c7b5806bf6d0e80c4f722158f7b92146-440"
+ },
+ "imagens/leves/boneca-natal/apontando-esquerda.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "645a82e186281fc7a0a42989e0a5bcbc30904ac9-440"
+ },
+ "imagens/leves/boneca-natal/apontando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "93851b1988ee2c681c64771adf1193a6438d8f63-440"
+ },
+ "imagens/leves/boneca-natal/boiando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "534d09d7795ba4d8905770f2ce1e0f64394f8afd-440"
+ },
+ "imagens/leves/boneca-natal/comemorando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "18afe57e53aa8bc7caca455633e95c531893ff60-440"
+ },
+ "imagens/leves/boneca-natal/confiante.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "2df2718a2b260aa883834c690e50162e6c593f70-440"
+ },
+ "imagens/leves/boneca-natal/confusa.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "8d7a609e0fc83581a7f303a108e190c471655931-440"
+ },
+ "imagens/leves/boneca-natal/desconfiada.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "3abb9d7bca7052ae6943a3e5715be18ca21b8c64-440"
+ },
+ "imagens/leves/boneca-natal/feliz-olhos-fechados.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "f5e0da101ba7dc71a075fa0ede790eb8806b57b6-440"
+ },
+ "imagens/leves/boneca-natal/neutra-sorrindo.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "495f4759890d3f7d3a0e7d3fcec7e40a1490eac4-440"
+ },
+ "imagens/leves/boneca-natal/olhando-lado.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "b35434c3c9abfdd7aebccc80d2aed0b52c4fd007-440"
+ },
+ "imagens/leves/boneca-natal/pavor.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "4d246bfd8e767f6868b5d6e4a744d51f5c22593c-440"
+ },
+ "imagens/leves/boneca-natal/pensando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "87b4031fc7283a174e5d713f441980f869bb5927-440"
+ },
+ "imagens/leves/boneca-natal/rindo.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "82500bf3246c647d18f920d1f47e44053e14f985-440"
+ },
+ "imagens/leves/boneca-natal/surpresa.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "fcda93d829e9c8db55297176585dfadb81d818c6-440"
+ },
+ "imagens/leves/boneca-natal/teve-uma-ideia.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "c7e7a7b992c2ed102effd27298b691469b322fb5-440"
+ },
+ "imagens/leves/boneca-natal/triste.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "c22a0a00db7beac15633144f1abf239bc228556b-440"
+ },
+ "imagens/leves/boneca/animada.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "dd04aa438ed5819669d3dbd9b35951ef236a2880-440"
+ },
+ "imagens/leves/boneca/apontando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "39a2e6fc843a1adc7203408ec620477e9bc8ddcd-440"
+ },
+ "imagens/leves/boneca/boiando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "d1a31b52713ac6058307f95955745af99542863e-440"
+ },
+ "imagens/leves/boneca/comemorando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "247b15026a5d1ad11efde36df42c26bb028c71a3-440"
+ },
+ "imagens/leves/boneca/confiante.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "81ef9f429bfcf74802540676be5496aa4286bbe1-440"
+ },
+ "imagens/leves/boneca/confusa.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "71f20964efe4f8e55e5920a14951edacdf288696-440"
+ },
+ "imagens/leves/boneca/desconfiada.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "95e608adb21f28df33efeed3d8271248697d7579-440"
+ },
+ "imagens/leves/boneca/feliz-olhos-fechados.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "6da0584a606d59ebec1d4de3a526f7519fc05276-440"
+ },
+ "imagens/leves/boneca/neutra-sorrindo.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "cb855a35f195e3e17c6f508f88501ca1655875b2-440"
+ },
+ "imagens/leves/boneca/olhando-lado.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "3106138b277a8f7bee3eaa6452e4c40c2e1844d3-440"
+ },
+ "imagens/leves/boneca/pavor.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "772fa8c8f3941d113dc491ef719e99a49ac7b332-440"
+ },
+ "imagens/leves/boneca/pensando.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "31b082326c558cc4ed989783f5d0bd6ddc026c5d-440"
+ },
+ "imagens/leves/boneca/rindo.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "79f430506ccb073e2c6606477decec0249447706-440"
+ },
+ "imagens/leves/boneca/surpresa.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "0efd893226f561871afbe8f34147b49fe4efd51e-440"
+ },
+ "imagens/leves/boneca/teve-uma-ideia.webp": {
+  "a": 605,
+  "l": 440,
+  "marca": "4d145c17815fccdca733058c4686187bd4ee0cd8-440"
+ },
+ "imagens/leves/boneca/triste.webp": {
+  "a": 432,
+  "l": 314,
+  "marca": "e7400fbcb1993e87f93426aba9e2d7d261732814-440"
+ },
+ "imagens/leves/capas-videos-internos/capa-tutorial-solidos-geometricos.webp": {
+  "a": 640,
+  "l": 640,
+  "marca": "2f9044953aee6bf05b3993c02c08c0c76d4b3519-640"
+ },
+ "imagens/leves/cursos/obra-em-construcao.webp": {
+  "a": 733,
+  "l": 1100,
+  "marca": "2405ac5eb8c47883050cc8216e29717d343e9371-1100"
+ },
+ "imagens/leves/logo/logo.webp": {
+  "a": 160,
+  "l": 160,
+  "marca": "66bb4716da2663ece7e538689d1fda5bc77a034a-160"
+ },
+ "imagens/leves/presentes/formulario-de-bolso/capa.webp": {
+  "a": 1274,
+  "l": 900,
+  "marca": "b827a74bae7741d93ad7eaceb1ad620d48198525-900"
+ },
+ "imagens/leves/presentes/formulario-de-bolso/imagem-2.webp": {
+  "a": 1274,
+  "l": 900,
+  "marca": "5db353285373824041835a44cce441326840ad29-900"
+ },
+ "imagens/leves/presentes/mini-kit-matematica/capa.webp": {
+  "a": 1274,
+  "l": 900,
+  "marca": "e10b4fd5b5777343a894e0e7e0ad80b597f63168-900"
+ },
+ "imagens/leves/presentes/mini-kit-matematica/imagem-2.webp": {
+  "a": 1274,
+  "l": 900,
+  "marca": "bf7741d7712295c284f158fc64257f3f901219ac-900"
+ },
+ "imagens/leves/presentes/mini-kit-matematica/imagem-3.webp": {
+  "a": 1274,
+  "l": 900,
+  "marca": "3acd92d76c4f1c12ed5c7f06da30f891ca398344-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/capa.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "89f67cd114e9af721a6f34a24470b6723e92b502-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/imagem-2.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "ee9555cd041f363f0ee780dd3c6669c3ff6f5707-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/imagem-3.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "1aeda437b8f74abdf689ba6b127dc796044111ed-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/imagem-4.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "181f36f4ba01526c056273498d1c04a6031d5d9e-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/imagem-5.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "7530b632ed3016eb26e380b6121ada21847f2e42-900"
+ },
+ "imagens/leves/presentes/plano-cartesiano/imagem-6.webp": {
+  "a": 1273,
+  "l": 900,
+  "marca": "5373a4fd35517fab6962b64ac0e95498b4041f28-900"
+ },
+ "imagens/leves/produtos/10-jogos-matematicos.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "d56dd6cf73b8521b764817d9c38eb5583e4025f2-900"
+ },
+ "imagens/leves/produtos/funcao-quadratica.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "4d1dfe979be1eb1cdcdbc3763abcb632924b45a6-900"
+ },
+ "imagens/leves/produtos/maquina-da-funcao.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "367cc334a97aeb06f281da8f5e97cd8de78a9ddc-900"
+ },
+ "imagens/leves/produtos/moldes-solidos-geometricos.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "421350e477b64b0851203686d21ee518b9e47252-900"
+ },
+ "imagens/leves/produtos/plano-aula-quadrados-perfeitos-tampinhas.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "885e3cb697df1598006f8fc2292630d368430dcd-900"
+ },
+ "imagens/leves/produtos/resumo-divisores.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "73c81bc0dd9248f2eb066884f24f3bc2a7374a3f-900"
+ },
+ "imagens/leves/produtos/resumo-funcao-afim.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "1b8c8ec58a43a3976f530323fc599a0d9d4ec7d4-900"
+ },
+ "imagens/leves/produtos/resumo-funcao-exponencial.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "97506bfbf2a68ebdf0435819b3a44b59c3b1e1b9-900"
+ },
+ "imagens/leves/produtos/resumo-funcao-modular.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "208ebda58a72b5bf8ccbc50d5106e5f95d840f21-900"
+ },
+ "imagens/leves/produtos/resumo-introducao-estudo-funcoes.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "d47ee5f31cba6aeecd798fb122ebc216ec2854df-900"
+ },
+ "imagens/leves/produtos/resumo-teoria-conjuntos.webp": {
+  "a": 900,
+  "l": 900,
+  "marca": "bb210d2e0330824ea3df5885c844e6bf2622a667-900"
+ },
+ "imagens/leves/professora/professora-sobre.webp": {
+  "a": 807,
+  "l": 800,
+  "marca": "5efe18d243098bcae3467a686e764e4208d242bb-800"
+ }
+}

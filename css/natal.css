@@ -1,0 +1,93 @@
+/* ===== DECORAÇÃO DE NATAL =====
+   Tudo aqui depende da classe "natal", ligada em js/config.js.
+   natal: false desliga tudo e o site volta às cores normais. */
+.natal {
+  --vermelho: #c4232f;
+  --dourado: #ffcb3d;
+  --ceu: #06205c;
+  --ceu-linha: rgba(160, 200, 255, .085);
+  --ceu-titulo: #ffffff;
+  --ceu-texto: #dfe9fb;
+  --ceu-forte: #ffdf85;
+}
+
+/* Pisca-pisca: o fio pende em parábolas (curvas de Bézier de 2º grau) */
+.natal .topo::before, .natal .topo::after {
+  content: ""; position: absolute; left: 0; right: 0; top: calc(100% - 3px); height: 32px; pointer-events: none;
+  background-repeat: repeat-x; background-position: center top; background-size: 240px 32px;
+}
+.natal .topo::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='32'%3E%3Cpath d='M0 2Q60 34 120 2Q180 34 240 2' fill='none' stroke='%2336695e' stroke-width='2'/%3E%3Cg stroke='%23042772' stroke-opacity='.25'%3E%3Cellipse cx='30' cy='21' rx='4.5' ry='6.5' fill='%23c4232f'/%3E%3Cellipse cx='90' cy='21' rx='4.5' ry='6.5' fill='%23ffcb3d'/%3E%3Cellipse cx='180' cy='25' rx='4.5' ry='6.5' fill='%2302a25e'/%3E%3C/g%3E%3C/svg%3E"); }
+.natal .topo::after { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='32'%3E%3Cg stroke='%23042772' stroke-opacity='.25'%3E%3Cellipse cx='60' cy='25' rx='4.5' ry='6.5' fill='%2302a25e'/%3E%3Cellipse cx='150' cy='21' rx='4.5' ry='6.5' fill='%23c4232f'/%3E%3Cellipse cx='210' cy='21' rx='4.5' ry='6.5' fill='%23ffcb3d'/%3E%3C/g%3E%3C/svg%3E"); animation: pisca 2.8s ease-in-out infinite; }
+@keyframes pisca { 50% { opacity: .35; } }
+
+/* Neve: flocos de Koch, um fractal (criados em natal.js) */
+.neve { position: absolute; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+.neve svg { position: absolute; top: -40px; fill: #fff; animation: cai linear infinite; }
+@keyframes cai { to { transform: translate(var(--vento), var(--queda)) rotate(200deg); } }
+
+/* Árvore no plano cartesiano */
+.natal .hero { padding-top: 74px; }
+.arvore { position: absolute; left: -4%; bottom: 0; width: 76%; height: auto; overflow: visible; }
+.natal .hero__cena { justify-content: flex-end; }
+.natal .hero__professora { width: min(350px, 72%); }
+.arvore .eixo { stroke: #a9c6f5; stroke-width: 1.5; opacity: .55; }
+.arvore .contorno { fill: rgba(2, 162, 94, .3); stroke: #2fd08c; stroke-width: 4; stroke-linejoin: round; stroke-dasharray: 1; animation: traca 2.4s ease-in-out both; }
+.arvore .enfeites { animation: acende .6s 2.1s both; }
+.arvore .fio { fill: none; stroke: var(--dourado); stroke-width: 2; opacity: .8; }
+.arvore text { font: 700 15px var(--fonte-titulo); fill: #cfe0ff; }
+.arvore .luz { animation: pisca 2.6s ease-in-out infinite; }
+.arvore .luz--b { animation-delay: -1.3s; }
+@keyframes traca { from { stroke-dashoffset: 1; fill-opacity: 0; } 70% { fill-opacity: 0; } to { stroke-dashoffset: 0; } }
+@keyframes acende { from { opacity: 0; } }
+
+/* Botões sobre o céu */
+.natal .hero .botao--contorno:hover { background: #fff; border-color: #fff; color: var(--azul); }
+
+/* Neve acumulada em cima dos painéis */
+.natal .p-painel::before, .natal .galeria__quadro::before {
+  content: ""; position: absolute; left: 14px; right: 14px; top: -11px; height: 24px; pointer-events: none; z-index: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='24'%3E%3Cpath d='M0 11C14 1 34 1 52 7S92 1 112 5s34 0 48 6v3c-9 1-10 8-19 8s-10-8-22-8-11 5-21 5-12-6-24-6-12 10-22 10-12-9-23-9-9 5-16 5-7-5-13-5Z' fill='%23fff'/%3E%3C/svg%3E") repeat-x left top / 160px 24px;
+}
+.natal .p-painel { background: #e3eff9; }
+.natal .galeria__quadro { margin-top: 10px; }
+
+/* Selo de público vira etiqueta de presente */
+.natal .publico { background: var(--dourado); }
+.natal .ceu .publico { background: var(--dourado); margin-top: 10px; }
+.natal .ceu .publico::before { background: var(--ceu); }
+
+/* Convite, seções e detalhes vermelhos */
+.natal .card__imagem { border-color: transparent; box-shadow: 0 0 0 1px var(--linha); }
+.natal .card:hover .card__imagem { box-shadow: 0 0 0 4px var(--vermelho); }
+.natal .sobre { background: #eef6fb; }
+.natal .sobre__foto img { border: 10px solid #fff; outline: 4px solid var(--vermelho); outline-offset: 0; border-radius: 28px; }
+.visco { position: absolute; width: 118px; left: -26px; top: -30px; z-index: 2; pointer-events: none; }
+.natal .ambos__lado, .natal .ambos__lado + .ambos__lado { border-color: var(--vermelho); }
+.natal .cursos.ceu, .natal .p-final.ceu { --ceu: #06205c; --ceu-linha: rgba(160, 200, 255, .085); }
+.natal .cursos { padding-bottom: 130px; }
+.natal .cursos .morro path { fill: var(--verde-claro); }
+.natal .rodape { background: #041640; }
+
+/* Páginas dos presentes: a capa vem embrulhada com fita e laço na cor da caixa */
+.natal .pagina-presente .galeria__quadro { border: 8px solid var(--fita); padding: 12px; }
+.natal .pagina-presente .galeria__quadro::before { display: none; }
+.laco { position: absolute; width: 170px; left: 50%; top: -62px; margin-left: -85px; z-index: 3; pointer-events: none; }
+.laco path, .laco rect { fill: var(--fita); stroke: #fff; stroke-width: 3; stroke-linejoin: round; }
+.natal .pagina-presente .galeria { padding-top: 54px; }
+.natal .pagina-presente .p-hero { padding-bottom: 120px; }
+
+@media (max-width: 860px) {
+  .natal .hero { padding-top: 60px; }
+  .arvore { width: 70%; left: 0; }
+  .arvore text { font-size: 18px; }
+  .natal .hero__professora { width: min(270px, 66%); }
+  .natal .p-hero { padding-top: 56px; }
+  .natal .cursos { padding-bottom: 90px; }
+  .visco { width: 92px; left: -14px; top: -24px; }
+}
+@media (max-width: 520px) {
+  .neve svg:nth-child(2n) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .neve svg { top: var(--parado); }
+}

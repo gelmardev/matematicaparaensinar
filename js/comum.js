@@ -1,37 +1,27 @@
-/* Funções compartilhadas pela página inicial e pelas páginas de produto */
+/* Compartilhado por todas as páginas: bonecas, imagens ausentes e ano do rodapé */
 (function () {
-  document.documentElement.classList.add('js');
+  var natal = document.documentElement.classList.contains('natal');
+  var raiz = /\/(produtos|presentes)\/[^/]*$/.test(location.pathname) ? '../' : '';
 
-  // Imagem ausente → espaço reservado discreto (nunca quebra o layout)
+  // Cada <img data-boneca="nome"> recebe a versão normal ou a de Natal (ver js/config.js).
+  // data-boneca-natal="outro-nome" troca a pose só no Natal.
+  document.querySelectorAll('img[data-boneca]').forEach(function (img) {
+    var nome = (natal && img.dataset.bonecaNatal) || img.dataset.boneca;
+    img.addEventListener('error', function () { img.style.display = 'none'; }, { once: true });
+    img.src = raiz + 'imagens/leves/' + (natal ? 'boneca-natal/' : 'boneca/') + nome + '.webp';
+  });
+
+  // Imagem ausente: espaço reservado discreto
   function reservar(img) {
-    if (img.dataset.reservado) return;
-    img.dataset.reservado = '1';
     var caixa = document.createElement('span');
     caixa.className = 'sem-imagem';
-    caixa.setAttribute('role', 'img');
-    caixa.setAttribute('aria-label', img.alt || 'Imagem em breve');
     caixa.textContent = 'Imagem em breve';
-    if (img.classList.contains('decor')) caixa.style.display = 'none';
     img.replaceWith(caixa);
   }
-  window.vigiarImagens = function (raiz) {
-    (raiz || document).querySelectorAll('img').forEach(function (img) {
-      img.addEventListener('error', function () { reservar(img); }, { once: true });
-      if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) reservar(img);
-    });
-  };
+  document.querySelectorAll('img:not([data-boneca])').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0) reservar(img);
+    else img.addEventListener('error', function () { reservar(img); }, { once: true });
+  });
 
-  // Aparecer suavemente ao rolar
-  window.ativarReveal = function () {
-    var itens = document.querySelectorAll('.reveal:not(.visivel)');
-    if (!('IntersectionObserver' in window)) { itens.forEach(function (e) { e.classList.add('visivel'); }); return; }
-    var obs = new IntersectionObserver(function (lista) {
-      lista.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('visivel'); obs.unobserve(x.target); } });
-    }, { threshold: .12 });
-    itens.forEach(function (e) { obs.observe(e); });
-  };
-
-  window.escapar = function (t) {
-    return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
-  };
+  document.getElementById('ano').textContent = new Date().getFullYear();
 })();

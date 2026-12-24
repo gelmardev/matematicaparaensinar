@@ -1,0 +1,58 @@
+/* ===== Presentes: caixas, comemoração e páginas dos presentes =====
+   Funciona com ou sem a decoração de Natal. */
+.caixa__svg { display: block; width: 100%; height: auto; overflow: visible; }
+.caixa__luz { opacity: 0; }
+.caixa__fundo { opacity: 0; }
+
+.sala { min-height: calc(100vh - var(--topo-h)); padding: 64px 0 170px; text-align: center; }
+.sala h1 { max-width: 16em; margin-inline: auto; font-size: clamp(2.1rem, 4.6vw, 3.4rem); }
+.sala__sub { font-size: 1.2rem; max-width: 36em; margin-inline: auto; }
+.presentes { list-style: none; margin: 84px auto 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 56px; max-width: 900px; position: relative; z-index: 4; }
+.presente { min-width: 0; }
+.caixa { position: relative; display: block; width: 100%; max-width: 230px; margin-inline: auto; padding: 0; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.caixa:focus-visible { outline-width: 4px; outline-offset: 12px; border-radius: 14px; }
+.presente__nome { margin: 14px 0 0; font: 700 1.25rem/1.2 var(--fonte-titulo); color: var(--ceu-titulo); }
+.presente__link { display: inline-block; margin-top: 6px; font-weight: 700; line-height: 1.35; color: var(--ceu-titulo); text-underline-offset: 4px; }
+
+/* Tampa: levanta ao passar o cursor, treme e voa ao abrir */
+.caixa__tampa { transform-box: fill-box; transform-origin: 90% 100%; transition: transform .25s ease-out; }
+.caixa:hover:not(.aberta) .caixa__tampa { transform: translateY(-7px) rotate(2deg); }
+.caixa.abrindo .caixa__svg { animation: treme .5s ease-in-out; }
+.caixa.aberta .caixa__tampa { transform: translate(34px, -34px) rotate(28deg); transition: transform .55s cubic-bezier(.2, 1.5, .4, 1); }
+.caixa.aberta .caixa__luz { opacity: .85; transition: opacity .4s; }
+.caixa.aberta .caixa__fundo { opacity: .35; }
+@keyframes treme { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-3deg); } 40% { transform: rotate(3deg); } 60% { transform: rotate(-4deg) scale(1.02); } 80% { transform: rotate(4deg) scale(1.03); } }
+
+.sinal { position: absolute; left: 50%; top: 42%; font: 800 1.7rem/1 var(--fonte-titulo); pointer-events: none; opacity: 0; animation: salta 1.15s cubic-bezier(.15, .7, .35, 1) both; z-index: 5; }
+.caixa .sinal { color: #ffcb3d !important; }
+@keyframes salta { 0% { opacity: 1; transform: translate(-50%, -50%) scale(.3); } 65% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) rotate(var(--g)); } }
+
+/* Comemoração */
+.festa { --cor: #c4232f; width: min(520px, calc(100% - 32px)); max-height: calc(100dvh - 32px); border: 0; border-radius: 24px; padding: 34px; box-shadow: inset 0 12px 0 var(--cor); text-align: center; background: #fff; color: var(--texto); overflow-x: hidden; }
+.festa[data-cor="verde"] { --cor: #02a25e; }
+.festa[data-cor="azul"] { --cor: #1a4bb0; }
+.festa::backdrop { background: rgba(2, 18, 56, .78); }
+.festa[open] { animation: chega .35s cubic-bezier(.2, 1.3, .4, 1); }
+@keyframes chega { from { opacity: 0; transform: translateY(24px) scale(.94); } }
+.festa__fechar { position: absolute; right: 12px; top: 24px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #eef3f8; color: var(--azul); cursor: pointer; z-index: 6; }
+.festa__fechar:hover { background: var(--azul); color: #fff; }
+.festa__boneca { height: min(240px, 34dvh); width: auto; margin: 4px auto 10px; }
+.festa[open] .festa__boneca { animation: pula .55s ease-in-out 4 alternate; }
+@keyframes pula { from { transform: translateY(8px); } to { transform: translateY(-12px) rotate(3deg); } }
+.festa__confete { position: absolute; inset: 0; pointer-events: none; }
+.festa h2 { font-size: clamp(1.45rem, 4.4vw, 1.9rem); }
+.festa p { font-weight: 700; }
+
+/* Página do presente: a cor da caixa vira a cor da fita */
+.pagina-presente { --fita: #c4232f; }
+.pagina-presente.cor-verde { --fita: #02a25e; }
+.pagina-presente.cor-azul { --fita: #1a4bb0; }
+
+@media (max-width: 640px) {
+  .sala { padding: 40px 0 120px; }
+  .presentes { grid-template-columns: 1fr 1fr; gap: 72px 28px; margin-top: 84px; }
+  .presente:last-child { grid-column: 1 / -1; }
+  .caixa { max-width: 140px; }
+  .festa { padding: 28px 20px 24px; }
+  .festa .botao { width: 100%; }
+}
