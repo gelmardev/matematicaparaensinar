@@ -7,6 +7,15 @@
   var TONS = ['#c4232f', '#02a25e', '#1a4bb0', '#d99a00'];
   var ocupado = false;
 
+  // Caixas já abertas ficam guardadas neste navegador, para continuarem abertas na próxima visita
+  var CHAVE = 'presentes-abertos';
+  function lerAbertas() { try { return JSON.parse(localStorage.getItem(CHAVE)) || []; } catch (e) { return []; } }
+  function guardar(cor) {
+    var l = lerAbertas();
+    if (l.indexOf(cor) < 0) l.push(cor);
+    try { localStorage.setItem(CHAVE, JSON.stringify(l)); } catch (e) { /* navegador sem armazenamento: vale só nesta visita */ }
+  }
+
   // Sinais de Matemática saltando no lugar de confete
   function jogar(alvo, quantos, alcance) {
     if (parado.matches) return;
@@ -39,8 +48,10 @@
   document.getElementById('caixas').addEventListener('click', function (e) {
     var caixa = e.target.closest('.caixa');
     if (!caixa || ocupado) return;
+    // Já aberta: vai direto às informações do presente
+    if (caixa.classList.contains('aberta')) { location.href = caixa.dataset.url; return; }
     ocupado = true;
-    if (caixa.classList.contains('aberta') || parado.matches) {
+    if (parado.matches) {
       marcar(caixa); comemorar(caixa); return;
     }
     caixa.classList.add('abrindo');
@@ -51,9 +62,18 @@
   function marcar(caixa) {
     caixa.classList.remove('abrindo');
     caixa.classList.add('aberta');
-    caixa.setAttribute('aria-label', 'Caixa ' + caixa.dataset.caixa + ' aberta: ' + caixa.dataset.nome);
+    caixa.setAttribute('aria-label', 'Presente aberto. Ver ' + caixa.dataset.nome);
+    caixa.parentNode.querySelector('.presente__nome').textContent = 'Presente aberto';
+    guardar(caixa.dataset.caixa);
     caixa.parentNode.querySelector('.presente__link').hidden = false;
   }
+
+  lerAbertas().forEach(function (cor) {
+    var c = document.querySelector('.caixa[data-caixa="' + cor + '"]');
+    if (c) marcar(c);
+  });
+  // Ao voltar pelo botão do navegador, a comemoração não reaparece
+  window.addEventListener('pageshow', function (e) { if (e.persisted && festa.open) festa.close(); });
 
   document.getElementById('festaFechar').addEventListener('click', function () { festa.close(); });
   festa.addEventListener('click', function (e) { if (e.target === festa) festa.close(); });

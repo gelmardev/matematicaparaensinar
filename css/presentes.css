@@ -20,6 +20,10 @@
 .caixa.abrindo .caixa__svg { animation: treme .5s ease-in-out; }
 .caixa.aberta .caixa__tampa { transform: translate(34px, -34px) rotate(28deg); transition: transform .55s cubic-bezier(.2, 1.5, .4, 1); }
 .caixa.aberta .caixa__luz { opacity: .85; transition: opacity .4s; }
+.caixa.aberta .caixa__luz { animation: brilha 3s .6s ease-in-out infinite; }
+.caixa.aberta:hover .caixa__svg { transform: translateY(-4px); }
+.caixa__svg { transition: transform .25s ease-out; }
+@keyframes brilha { 50% { opacity: .5; } }
 .caixa.aberta .caixa__fundo { opacity: .35; }
 @keyframes treme { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-3deg); } 40% { transform: rotate(3deg); } 60% { transform: rotate(-4deg) scale(1.02); } 80% { transform: rotate(4deg) scale(1.03); } }
 
